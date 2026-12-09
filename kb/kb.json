@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-11-18T13:13:25.144Z",
-  "updatedAt": "2026-11-17T13:39:10.922Z",
-  "recordCount": 172,
+  "fetchedAt": "2026-12-09T18:05:36.959Z",
+  "updatedAt": "2026-12-08T15:43:15.934Z",
+  "recordCount": 186,
   "records": [
     {
       "id": "rec01yqHvgetnrvGn",
@@ -135,6 +135,25 @@
         "research"
       ],
       "url": "https://github.com/callbacked/kinesis"
+    },
+    {
+      "id": "rec1QY7t3FcOXB4g2",
+      "capabilityTags": [
+        "ui-design",
+        "documentation"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-07",
+      "description": "A curated collection of 84 DESIGN.md files - plain-markdown design-system documents extracted from public brand sites (Claude, Cursor, Vercel, fintech, retro-web 90s styles). Copy one into a project and tell a coding agent to build UI matching that look.",
+      "improvementClaim": "Gives coding agents a real brand design system to imitate instead of default purple-gradient slop.",
+      "install": "Browse the list - no install",
+      "name": "VoltAgent/awesome-design-md",
+      "stars": 128800,
+      "stepArchetypes": [
+        "document",
+        "scaffold"
+      ],
+      "url": "https://github.com/VoltAgent/awesome-design-md"
     },
     {
       "id": "rec1lQlBJLCMjsivF",
@@ -286,6 +305,26 @@
       "url": "https://github.com/rohitg00/awesome-claude-code-toolkit"
     },
     {
+      "id": "rec3uYtQQPbBftvEd",
+      "capabilityTags": [
+        "code-generation",
+        "image-generation"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-07",
+      "description": "HeyGen's open-source AI video editor and rendering framework: write a video as HTML/CSS/JS with seekable animations and render it to MP4. Built for AI coding agents (Claude Code, Codex, Cursor) with a no-code Studio desktop app on top.",
+      "improvementClaim": "Lets a coding agent produce real rendered MP4 video from HTML instead of hand-editing a timeline.",
+      "install": "npx skills add heygen-com/hyperframes",
+      "language": "TypeScript",
+      "name": "heygen-com/hyperframes",
+      "stars": 96400,
+      "stepArchetypes": [
+        "scaffold",
+        "code"
+      ],
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
       "id": "rec40X8RsDDCxskgJ",
       "capabilityTags": [
         "data-etl",
@@ -359,6 +398,24 @@
         "test"
       ],
       "url": "https://github.com/openai/codex-security"
+    },
+    {
+      "id": "rec5AxxZU5hy5p4oM",
+      "capabilityTags": [
+        "deployment",
+        "testing"
+      ],
+      "category": "Other",
+      "dateFirstSeen": "2026-12-07",
+      "description": "GitHub Actions suffered another disruption today - the latest in a December cadence of failures: ~4.5 hours on Dec 2, ~90 minutes on Dec 4, and ~40+ minutes today, per the status history. CI pipelines across the industry stalled repeatedly this week.",
+      "improvementClaim": "A reminder that single-provider CI is a single point of failure - redundancy planning beats status-page refreshing.",
+      "install": "Status page - no install",
+      "name": "GitHub Actions December outages",
+      "stepArchetypes": [
+        "deploy",
+        "test"
+      ],
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t"
     },
     {
       "id": "rec5EJi36XkGgCwlh",
@@ -438,6 +495,42 @@
         "review"
       ],
       "url": "https://github.com/DeusData/codebase-memory-mcp"
+    },
+    {
+      "id": "rec6JD6KKtC74XxBQ",
+      "capabilityTags": [
+        "ui-design"
+      ],
+      "category": "Other",
+      "dateFirstSeen": "2026-12-07",
+      "description": "A 3D animation of a pelican riding a bicycle along a winding sunset road - rendered entirely as ASCII characters inside a single <pre> element. No canvas, SVG, WebGL, images, fonts, or network requests.",
+      "improvementClaim": "Proves a full 3D raymarched scene fits in one dependency-free <pre> tag.",
+      "install": "Open index.html in a browser - no install",
+      "language": "JavaScript",
+      "name": "chetaslua/pelican-ride",
+      "stars": 89,
+      "stepArchetypes": [
+        "code"
+      ],
+      "url": "https://github.com/chetaslua/pelican-ride"
+    },
+    {
+      "id": "rec6kdi7En7JqhqiA",
+      "capabilityTags": [
+        "memory",
+        "research"
+      ],
+      "category": "Other",
+      "dateFirstSeen": "2026-12-07",
+      "description": "Arjun Kumar argues engineered agent-memory systems (encode, consolidate, compress) lose task-relevant information, and that letting an agent run SQL and full-text search over its own immutable raw event log matches or beats specialized memory products.",
+      "improvementClaim": "Claims a plain searchable event log replaces entire agent-memory products at a fraction of the cost.",
+      "install": "Blog post - no install",
+      "name": "Hatchery: The Bitter Lesson for Agent Memory",
+      "stepArchetypes": [
+        "research",
+        "document"
+      ],
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
     },
     {
       "id": "rec73uXCtq01rCM65",
@@ -690,6 +783,24 @@
         "deploy"
       ],
       "url": "https://github.com/diegosouzapw/OmniRoute"
+    },
+    {
+      "id": "rec9kTygsVKYnyfxo",
+      "capabilityTags": [
+        "api-integration",
+        "orchestration"
+      ],
+      "category": "MCP Server",
+      "dateFirstSeen": "2026-12-07",
+      "description": "Anthropic's Skills-over-MCP public beta: MCP servers can now ship workflow instructions (skills) alongside their tools, so Claude and Claude Code know how to use a server the moment it's connected. Tasks and Elicitation hit GA for Pro/Max/Ultra in the same release.",
+      "improvementClaim": "Makes any connected MCP server self-documenting - agents know how to use it out of the box.",
+      "install": "Built into Claude/Claude Code beta - no install",
+      "name": "Anthropic: Skills over MCP, Tasks GA",
+      "stepArchetypes": [
+        "orchestrate",
+        "document"
+      ],
+      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
     },
     {
       "id": "rec9vM2HgUuPp2l9S",
@@ -1849,6 +1960,26 @@
       "url": "https://www.anthropic.com/claude-opus-5-5"
     },
     {
+      "id": "recT8jIB7cOziERI9",
+      "capabilityTags": [
+        "testing",
+        "deployment"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-07",
+      "description": "A clean-room, open-source Linux kernel driver for NVIDIA GPUs written in Rust - a drop-in replacement for NVIDIA's proprietary kernel module that works with unmodified CUDA, PyTorch, NCCL, and nvidia-smi. Also removes vendor software locks: PCIe/BAR1 P2P, Resizable BAR by default, unlocked NVENC sessions, higher V100 HBM2 clocks.",
+      "improvementClaim": "Replaces NVIDIA's black-box kernel driver with auditable Rust and unlocks hardware features the vendor gates.",
+      "install": "sh tools/validate_all.sh && ./install.sh",
+      "language": "Rust",
+      "name": "quixiai/nvdriver",
+      "stepArchetypes": [
+        "code",
+        "test",
+        "deploy"
+      ],
+      "url": "https://github.com/quixiai/nvdriver"
+    },
+    {
       "id": "recTk7T1p4eGCK6na",
       "capabilityTags": [
         "documentation",
@@ -2294,6 +2425,26 @@
       "url": "https://github.com/ruvnet/ruflo"
     },
     {
+      "id": "recdZguj2CTyT9Tu7",
+      "capabilityTags": [
+        "api-integration",
+        "deployment"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-07",
+      "description": "A free, open-source local AI runner: one-click install, download a model, and get OpenAI- and Anthropic-compatible APIs on localhost. Works as a local backend for Claude Code, Codex CLI, and OpenCode.",
+      "improvementClaim": "Turns running serious local LLMs for coding agents from a weekend project into a one-click install.",
+      "install": "curl install.sh from releases, then `strata launch`",
+      "language": "C++",
+      "name": "Niko1221/Strata",
+      "stars": 44700,
+      "stepArchetypes": [
+        "deploy",
+        "code"
+      ],
+      "url": "https://github.com/Niko1221/Strata"
+    },
+    {
       "id": "recdyIMahc2qt6GeK",
       "capabilityTags": [
         "memory",
@@ -2582,6 +2733,23 @@
       "url": "https://sphinx-six-theta.vercel.app/"
     },
     {
+      "id": "reckxPTiCg2ICAcx8",
+      "capabilityTags": [
+        "api-integration"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-07",
+      "description": "Turns an old Android phone into a desk panel and touch control deck for your PC: shows system stats, AI coding session status, and media controls over USB or Wi-Fi. No root, no account, no cloud.",
+      "improvementClaim": "Recycles a drawer phone into an always-on status panel for your PC and AI coding sessions.",
+      "install": "irm https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.ps1 | iex",
+      "name": "ersinkoc/phonebox",
+      "stars": 13100,
+      "stepArchetypes": [
+        "deploy"
+      ],
+      "url": "https://github.com/ersinkoc/phonebox"
+    },
+    {
       "id": "reckyeEM72ykBCPQ4",
       "capabilityTags": [
         "orchestration",
@@ -2778,6 +2946,27 @@
         "data-etl"
       ],
       "url": "https://github.com/pierrenade/short-video-generator-AI"
+    },
+    {
+      "id": "recodw4x1PuJcqBBV",
+      "capabilityTags": [
+        "ui-design",
+        "code-generation",
+        "api-integration"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-07",
+      "description": "An open standard and framework for Generative UI: an LLM streams a compact DSL (OpenUI Lang) that renders as live UI components as they arrive. You define a component library, it generates the system prompt, and model output becomes interactive interface.",
+      "improvementClaim": "Makes LLM-generated interfaces stream and render live instead of waiting on JSON blobs, with far fewer output tokens.",
+      "install": "npx @openuidev/cli@latest create --name my-app",
+      "language": "TypeScript",
+      "name": "thesysdev/openui",
+      "stars": 14000,
+      "stepArchetypes": [
+        "scaffold",
+        "code"
+      ],
+      "url": "https://github.com/thesysdev/openui"
     },
     {
       "id": "recoleHCOUVf1h1X3",
@@ -3029,6 +3218,63 @@
       "url": "https://github.com/cactus-compute/needle"
     },
     {
+      "id": "rectyat9CygDOJwi7",
+      "capabilityTags": [
+        "api-integration",
+        "code-search"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-07",
+      "description": "Cursor's official plugin specification and marketplace repo: plugins for code review, CI, team workflows, and third-party integrations like Gmail, Google Drive, Salesforce, and GitHub.",
+      "improvementClaim": "One manifest format makes a single plugin carry skills, rules, and MCP servers into Cursor.",
+      "install": "Install from Cursor marketplace UI - no CLI install",
+      "name": "cursor/plugins",
+      "stars": 13500,
+      "stepArchetypes": [
+        "scaffold",
+        "document"
+      ],
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "id": "recu2TkEJNJwvv9dp",
+      "capabilityTags": [
+        "security",
+        "review"
+      ],
+      "category": "Other",
+      "dateFirstSeen": "2026-12-07",
+      "description": "William Woodruff (yossarian, of pip-audit/sigstore fame) argues GitHub's moderation tools - per-user blocks and per-repo interaction limits - were built for 2012-scale abuse and can't handle 2026-scale AI-generated spam; open source needs shared, community-level moderation primitives.",
+      "improvementClaim": "Reframes GitHub spam defense from per-maintainer blocking to shared community-level moderation.",
+      "install": "Blog post - no install",
+      "name": "GitHub needs collective moderation primitives",
+      "stepArchetypes": [
+        "research",
+        "document"
+      ],
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives"
+    },
+    {
+      "id": "recu3VNEGys4RZrLD",
+      "capabilityTags": [
+        "research",
+        "orchestration"
+      ],
+      "category": "Claude Skill",
+      "dateFirstSeen": "2026-12-07",
+      "description": "An agent research skill that sweeps the last 30 days of Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub and ~15 more sources in parallel, ranks by engagement, merges duplicate stories, and has the host agent write a single cited brief.",
+      "improvementClaim": "Turns hours of manual multi-platform trend research into one cited brief per query.",
+      "install": "/plugin marketplace add mvanhorn/last30days-skill",
+      "language": "Python",
+      "name": "mvanhorn/last30days-skill",
+      "stars": 80500,
+      "stepArchetypes": [
+        "research",
+        "orchestrate"
+      ],
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
       "id": "recu6zi32KbONJQwW",
       "capabilityTags": [
         "documentation",
@@ -3262,6 +3508,26 @@
         "review"
       ],
       "url": "https://github.com/zhaoxuya520/reverse-skill"
+    },
+    {
+      "id": "recyVTxgbse15pOW9",
+      "capabilityTags": [
+        "ui-design",
+        "review",
+        "documentation"
+      ],
+      "category": "Other",
+      "dateFirstSeen": "2026-12-07",
+      "description": "'LLM UI Smells & How to Avoid Them' - a guide to spotting and fixing the generic, over-decorated interfaces LLMs produce: monospace eyebrow labels, pulsing status badges, default purple gradients, nested bordered cards, emoji decoration, hollow marketing copy, and the over-corrected 'indie' aesthetic.",
+      "improvementClaim": "Gives teams a named vocabulary and checklist to strip AI-slop styling before shipping.",
+      "install": "Browse the gist - no install",
+      "name": "birep/llm-ui-smells (gist)",
+      "stars": 244,
+      "stepArchetypes": [
+        "review",
+        "document"
+      ],
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
     },
     {
       "id": "recyb2CBcSwNcztZ0",
