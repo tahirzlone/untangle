@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-09T18:05:36.959Z",
-  "updatedAt": "2026-12-08T15:43:15.934Z",
-  "recordCount": 186,
+  "fetchedAt": "2026-12-16T15:29:38.075Z",
+  "updatedAt": "2026-12-16T00:33:36.096Z",
+  "recordCount": 201,
   "records": [
     {
       "id": "rec01yqHvgetnrvGn",
@@ -61,6 +61,23 @@
         "research"
       ],
       "url": "https://github.com/The-Swarm-Corporation/AutoHedge"
+    },
+    {
+      "id": "rec0rYlJ587mQF5a1",
+      "capabilityTags": [
+        "research"
+      ],
+      "category": "Other",
+      "dateFirstSeen": "2026-12-14",
+      "description": "A maintainer documented GitHub Sponsors taking a $1,000 fee on a $1,000 donation; a follow-up post says Sponsors is still not paying thousands of dollars owed to open-source developers. GitHub staff confirmed in-thread a bug that 'can cause maintainers to receive less than intended.'",
+      "improvementClaim": "A warning to audit platform payout ledgers — funding rails can silently eat 100% of a donation",
+      "install": "No install — read the posts; audit your Sponsors payouts",
+      "name": "GitHub Sponsors payout scandal (hyperknot + tadhglewis)",
+      "stepArchetypes": [
+        "research",
+        "document"
+      ],
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
     },
     {
       "id": "rec0vRVTNYbqd7QnU",
@@ -342,6 +359,24 @@
         "data-etl"
       ],
       "url": "https://github.com/firecrawl/anydoc"
+    },
+    {
+      "id": "rec4j7LVMGE9RdotO",
+      "capabilityTags": [
+        "code-generation",
+        "research"
+      ],
+      "category": "Other",
+      "dateFirstSeen": "2026-12-14",
+      "description": "DeepSeek's surprise Sunday drop of v4.1 Flash (build 1214), a fast, cheap flash-tier model that immediately dominated Hacker News and appeared on OpenRouter the same day.",
+      "improvementClaim": "Puts a frontier-fast flash model at commodity prices via one API slug",
+      "install": "OpenRouter: deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek-v4.1-Flash-1214",
+      "stepArchetypes": [
+        "research",
+        "code"
+      ],
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
     },
     {
       "id": "rec4s5VYabLmKjvnA",
@@ -974,6 +1009,26 @@
         "deploy"
       ],
       "url": "https://github.com/shaongitbd/doory"
+    },
+    {
+      "id": "recCXTS6dF35qD46G",
+      "capabilityTags": [
+        "testing",
+        "deployment"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-14",
+      "description": "Runs Apple's ecosystem at near-native speed on Linux: zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI and XCTest development, and a 316 ms instant-wake macOS KVM.",
+      "improvementClaim": "Lets iOS developers build and test on Linux instead of buying and maintaining Macs",
+      "install": "Clone repo, run setup scripts on Linux (KVM for macOS part)",
+      "language": "Python",
+      "name": "anshpay/simbox",
+      "stars": 3335,
+      "stepArchetypes": [
+        "test",
+        "deploy"
+      ],
+      "url": "https://github.com/anshpay/simbox"
     },
     {
       "id": "recCw4nQYDnbiBy3b",
@@ -1818,6 +1873,24 @@
       "url": "https://github.com/Nutlope/hallmark"
     },
     {
+      "id": "recPApPQPx3vRE234",
+      "capabilityTags": [
+        "api-integration",
+        "documentation"
+      ],
+      "category": "Other",
+      "dateFirstSeen": "2026-12-14",
+      "description": "Beta: MCP servers can now ship workflow skills alongside their tools in Claude and Claude Code (v2.1.331+). Servers deliver guidance on how to use their tools well, not just the tools themselves.",
+      "improvementClaim": "Lets one MCP install deliver both the tools and the know-how to use them",
+      "install": "No install — update Claude Code to 2.1.331+ and enable Skills",
+      "name": "Claude changelog: MCP servers now deliver skills",
+      "stepArchetypes": [
+        "document",
+        "orchestrate"
+      ],
+      "url": "https://claude.com/changelog/mcp-servers-now-deliver-skills"
+    },
+    {
       "id": "recPhgD3VUH3EVQP3",
       "capabilityTags": [
         "ui-design",
@@ -2019,6 +2092,25 @@
         "research"
       ],
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
+    },
+    {
+      "id": "recUsThgqSmbnWz3v",
+      "capabilityTags": [
+        "security",
+        "api-integration"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-14",
+      "description": "A 0.5 MB native remote-desktop app for macOS, Windows, and Linux (including Omarchy) that rides your existing Tailscale network for ultra-low-latency, 'butter smooth' screen control.",
+      "improvementClaim": "Replaces heavyweight remote-desktop suites with a 0.5 MB binary on a network you already trust",
+      "install": "Download native binary from releases; requires Tailscale on both ends",
+      "language": "C",
+      "name": "LewisOrton/tailremote",
+      "stars": 4690,
+      "stepArchetypes": [
+        "deploy"
+      ],
+      "url": "https://github.com/LewisOrton/tailremote"
     },
     {
       "id": "recVbqneCu0vGetHu",
@@ -2506,6 +2598,25 @@
       "url": "https://momo5502.com/posts/2026-10-09-game-decompilation/"
     },
     {
+      "id": "recfHVw2oGXT0qb3P",
+      "capabilityTags": [
+        "testing"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-14",
+      "description": "'Open an app. You're in iOS.' Boots real iOS 27.2.1 (iPhone 14 firmware) as an app on arm64 Android phones — no root, no emulator — from the developer behind KernelSU.",
+      "improvementClaim": "Turns any modern Android phone into a working iOS device without buying Apple hardware",
+      "install": "Install APK from GitHub releases, follow in-app setup",
+      "language": "C++",
+      "name": "tiann/iDroid",
+      "stars": 12893,
+      "stepArchetypes": [
+        "deploy",
+        "test"
+      ],
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
       "id": "recfmLfAr3rv9golu",
       "capabilityTags": [
         "code-search",
@@ -2525,6 +2636,43 @@
         "data-etl"
       ],
       "url": "https://github.com/xerj-org/xerj"
+    },
+    {
+      "id": "recg4OWbp1Dr0G3cf",
+      "capabilityTags": [
+        "review"
+      ],
+      "category": "Other",
+      "dateFirstSeen": "2026-12-14",
+      "description": "A bug report that went viral: Google's Antigravity agent CLI wrote 287 GB to disk in about 3.5 hours to maintain a 25 MB background-task log, filling users' drives.",
+      "improvementClaim": "A reminder that agent logging design can be a 10,000x write-amplification bug",
+      "install": "No install — read the issue; audit your agent CLI's disk writes",
+      "name": "google-antigravity/antigravity-cli (issue #1641)",
+      "stepArchetypes": [
+        "review",
+        "document"
+      ],
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+    },
+    {
+      "id": "recgKZgBOmMIi28hM",
+      "capabilityTags": [
+        "api-integration",
+        "code-search"
+      ],
+      "category": "MCP Server",
+      "dateFirstSeen": "2026-12-14",
+      "description": "OpenAI's open-source (Apache-2.0) tool that mounts MCP servers as a read-only Linux filesystem: tools become executable scripts, resources and skills become files, so any shell-capable agent can browse MCP with ls, cat, grep, and a search command — no MCP client needed. Labeled a developer demo.",
+      "improvementClaim": "Lets any shell-only agent use every MCP server without loading a single tool schema into context",
+      "install": "cargo build --workspace --release; mcpfs-fusefs mount <server-url> <dir>",
+      "language": "Rust",
+      "name": "openai/mcpfs",
+      "stars": 3956,
+      "stepArchetypes": [
+        "research",
+        "orchestrate"
+      ],
+      "url": "https://github.com/openai/mcpfs"
     },
     {
       "id": "recgbRFTcayUQFw0b",
@@ -2619,6 +2767,28 @@
       "url": "https://github.com/anthropics/claude-code/issues/107757"
     },
     {
+      "id": "reci96Nd4Z2pJ13Cc",
+      "capabilityTags": [
+        "code-generation",
+        "research",
+        "testing"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-14",
+      "description": "'Play Games. Learn Anything': describe a topic to your coding agent and it builds a browser game whose rules encode the key ideas — 16 launch games across 10 fields (sorting algorithms, circuits, truss statics, pharmacokinetics, courtroom evidence). Each game doubles as an RL training environment.",
+      "improvementClaim": "Turns any topic into an interactive learning game and RL environment in one agent session",
+      "install": "npx --yes game-anything@latest init",
+      "language": "JavaScript",
+      "name": "HKUDS/Game-Anything",
+      "stars": 7353,
+      "stepArchetypes": [
+        "scaffold",
+        "code",
+        "test"
+      ],
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
       "id": "reciqTJt4oVGwVPHy",
       "capabilityTags": [
         "code-search",
@@ -2693,6 +2863,28 @@
         "document"
       ],
       "url": "https://github.com/akitaonrails/ai-memory"
+    },
+    {
+      "id": "reckQJMWMD0QvBXow",
+      "capabilityTags": [
+        "data-etl",
+        "research",
+        "testing"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-14",
+      "description": "Open-source post-training stack for app developers: train, evaluate, and ship small task-specific models (500M-4B) on your own anonymized production LLM traces, using pre-configured recipes tested on real production data (model routers, decision models).",
+      "improvementClaim": "Makes training your own small production model from traces a recipe instead of a research project",
+      "install": "Clone repo, import traces, run a training recipe (self-hosted)",
+      "language": "TypeScript",
+      "name": "Gradiated/grad",
+      "stars": 395,
+      "stepArchetypes": [
+        "data-etl",
+        "code",
+        "test"
+      ],
+      "url": "https://github.com/gradiated/grad"
     },
     {
       "id": "reckm4a1qOWpKIaej",
@@ -3009,6 +3201,27 @@
       "url": "https://github.com/jingyaogong/minimind"
     },
     {
+      "id": "recpgdEz84MGiNniC",
+      "capabilityTags": [
+        "security",
+        "code-search",
+        "api-integration"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-14",
+      "description": "An open-source (Apache-2.0) reverse-engineering engine built for AI agents: reads executables, firmware, and app packages, finds functions and cross-references, and decompiles whole binaries to typed C pseudocode in seconds, with every answer tied to the original bytes.",
+      "improvementClaim": "Turns whole-binary decompilation from a 40-minute Ghidra session into a one-call agent tool",
+      "install": "Download prebuilt binary, then: zword-mcp setup",
+      "language": "Rust",
+      "name": "sai2fast/zword",
+      "stars": 2964,
+      "stepArchetypes": [
+        "research",
+        "review"
+      ],
+      "url": "https://github.com/sai2fast/zword"
+    },
+    {
       "id": "recpn0lNXoM9HX3nL",
       "capabilityTags": [
         "ui-design",
@@ -3144,6 +3357,25 @@
       "url": "https://ccleaks.com/news/claude-code-2-1-259-managed-mcp-servers-sep-2026"
     },
     {
+      "id": "recrlMY97VXaXSlBs",
+      "capabilityTags": [
+        "ui-design"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-14",
+      "description": "A large set of cross-platform Rust desktop UI components (tables, charts, editors, forms) for building native apps on GPUI, the GPU-accelerated UI framework extracted from the Zed editor.",
+      "improvementClaim": "Makes building fast native Rust desktop UIs practical without writing widgets from scratch",
+      "install": "Add to Cargo.toml as dependency (gpui-kit)",
+      "language": "Rust",
+      "name": "longbridge/gpui-kit",
+      "stars": 22660,
+      "stepArchetypes": [
+        "scaffold",
+        "code"
+      ],
+      "url": "https://github.com/longbridge/gpui-kit"
+    },
+    {
       "id": "recsQKIYrygM9ZeFd",
       "capabilityTags": [
         "ui-design"
@@ -3158,6 +3390,26 @@
         "scaffold"
       ],
       "url": "https://loficities.com"
+    },
+    {
+      "id": "recsdDGbCktEd8Ucr",
+      "capabilityTags": [
+        "image-generation",
+        "api-integration"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-14",
+      "description": "A 1.7 MB pure-Rust headless 3D modeling engine built for AI agents, positioned as an independent alternative to headless Blender. Produces watertight meshes, exports GLB/STL/OBJ/3MF/STEP, and renders PNG previews and SVG blueprints with no GPU.",
+      "improvementClaim": "Gives AI agents real CAD-grade 3D modeling at 1/530th the footprint of headless Blender",
+      "install": "npx -y sculta-3d eval ...",
+      "language": "Rust",
+      "name": "wrong-nebula/sculta",
+      "stars": 26016,
+      "stepArchetypes": [
+        "scaffold",
+        "code"
+      ],
+      "url": "https://github.com/wrong-nebula/sculta"
     },
     {
       "id": "recssajLEV4aWIWWJ",
@@ -3297,6 +3549,26 @@
       "url": "https://github.com/anthropics/knowledge-work-plugins"
     },
     {
+      "id": "recu9iiPejp8kfiIs",
+      "capabilityTags": [
+        "image-generation",
+        "ui-design"
+      ],
+      "category": "Claude Skill",
+      "dateFirstSeen": "2026-12-14",
+      "description": "An Agent Skill for making lit, animated pixel-art games, films, seamless loops, posters, and UI screens from plain words, photos, or sketches. Nothing is drawn from sprite sheets — every frame is computed.",
+      "improvementClaim": "Gives agents a real lighting engine for pixel art instead of sprite-sheet collage",
+      "install": "npx skills add xikhar/pixelcore",
+      "language": "JavaScript",
+      "name": "xikhar/pixelcore",
+      "stars": 2949,
+      "stepArchetypes": [
+        "scaffold",
+        "code"
+      ],
+      "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
       "id": "recv3hUXaTkx06f7t",
       "capabilityTags": [
         "review"
@@ -3312,6 +3584,24 @@
         "code"
       ],
       "url": "https://github.blog/changelog/2026-07-30-stacked-pull-requests-are-now-in-public-preview/"
+    },
+    {
+      "id": "recwtmEkTfMVILW4f",
+      "capabilityTags": [
+        "image-generation"
+      ],
+      "category": "GitHub Trending",
+      "dateFirstSeen": "2026-12-14",
+      "description": "Open text-to-song generation that runs on your own computer and streams songs faster than they play. Coverage reports it tops the open song benchmark while fitting on an 8 GB GPU.",
+      "improvementClaim": "Puts studio-style full-song generation on a consumer GPU instead of a paid cloud service",
+      "install": "Clone repo, pip install backend, download weights, run generate script",
+      "language": "Python",
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 2387,
+      "stepArchetypes": [
+        "code"
+      ],
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
     },
     {
       "id": "recwvGQZF0yPKwH5Z",
